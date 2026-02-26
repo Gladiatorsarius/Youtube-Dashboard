@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #f7f7f8;
+  color: #111;
+}
+input, button, select {
+  font-size: 14px;
+  padding: 6px 8px;
+  margin: 4px 0;
+}
